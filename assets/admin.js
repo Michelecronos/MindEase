@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{const el=document.getElementById('adminChart');if(!el)return;const s=document.createElement('script');s.src='../assets/app.js';s.onload=()=>window.drawMindEaseChart?.(el);document.head.appendChild(s)});
